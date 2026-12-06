@@ -6,11 +6,11 @@ Guide and best practices for developing Lost Scripts for [MOHO][1]<sup>®</sup> 
 
 - **The Monorepo (<kbd>lost-scripts</kbd>):** The master repository, **workshop and source of truth**. It mirrors Moho Pro's directory structure, allowing Scripts, Modules, Utils, and Docs to coexist interconnected. Since its name matches the username, it becomes a ✨*special*✨ repository whose README (the one with the Catalog) appears directly in the organization's [GitHub profile][4].
 
-- **The Script Packs (e.g., <kbd>ls_shapes</kbd>):** Independent repositories that act as "History Arks" and "Distribution Containers". They are **not for development**; they are finalized versions automatically populated by the Builder. The primary rule is simple: the presence of the [`ScriptDeps`](#3-creating-a-new-script "See point 3.2 et seq...") variable determines what becomes a standalone pack versus a shared resource.
+- **The Script Packs (e.g., <kbd>ls_shapes</kbd>):** Independent repositories that act as "History Arks" and "Distribution Containers". They are **not for development**; they are finalized versions automatically populated by the Builder. The primary rule is simple: the presence of the [`ScriptDeps`](#3--creating-a-new-script "See point 3.2 et seq...") variable determines what becomes a standalone pack versus a shared resource.
 
 ---
 
-### 0\. ⏱️ **In Zero Seconds** (Your day-to-day once set up)
+### 0\. ⏱️ **In Zero Seconds** (Once Set Up)
 
 1. **Code:** Create or work in your scripts/dependencies and test in Moho® as usual, but securely inside the Monorepo.
 2. **Build:** Run the Builder (`BUILDER.sh`) to automatically gather dependencies, inject metadata, and generate the final distributions (assets, docs, and ZIPs).
